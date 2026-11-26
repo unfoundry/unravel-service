@@ -48,3 +48,7 @@ docker compose up -d --build
 - `POST /api/decrypt` — Decrypt password-protected XLSX file in-memory
 - `POST /api/process` — Headless schema-based dataset cleaning & validation
 - `GET /metrics` — Telemetry and usage stats
+
+## License
+
+GNU General Public License Copyright &copy; 2026 Unravel / Unfoundry.
